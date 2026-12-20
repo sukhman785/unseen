@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1915">
+<meta name="description" content="A tire repair, a bowl of wontons and a new way to discover independent businesses. Watch Sukhman Brar’s short film and try the UNSEEN prototype.">
+<meta name="robots" content="noindex">
+<title>UNSEEN | A short film by Sukhman Brar</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="nail.jpg" as="image">
+<link rel="stylesheet" href="film.css">
+</head>
+<body>
+<header class="edge">
+ <a class="logo" href="./index.html"><img src="mark.svg" width="36" height="33" alt="">UNSEEN</a>
+ <nav aria-label="Explore"><a href="#notes" class="notes-link">Project notes</a><a class="cta" href="prototype.html">Try the prototype</a></nav>
+</header>
+<main>
+ <section class="theatre" aria-label="UNSEEN film">
+  <div class="player">
+   <video playsinline controls preload="metadata" poster="nail.jpg" aria-label="UNSEEN, a film by Sukhman Brar with open captions" src="unseen.mp4">Watch <a href="unseen.mp4">UNSEEN</a>.</video>
+   <button class="cover" hidden aria-label="Play UNSEEN, 2 minutes 25 seconds">
+    <span class="heading">It started<br>with <em>a nail.</em></span>
+    <span class="play"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18l15-9z"/></svg></span>Play film <span class="duration">2:25</span></span>
+   </button>
+  </div>
+  <div class="credit"><h1>Great businesses deserve to be found.</h1><span>By Sukhman Brar <i></i> Relay Open Call 2026</span></div>
+  <div class="txtlink"><a href="#notes">Project notes</a><a href="unseen.mp4" target="_blank" rel="noopener">Open video file</a></div>
+ </section>
+ <article id="notes">
+  <div class="paper">
+   <p class="label">Project notes</p>
+   <h2>What did I <em>walk past?</em></h2>
+   <p class="lead">An independent tire shop repaired a tire several bigger shops had suggested replacing. That earned my trust. But first, I had to find them.</p>
+   <div class="cols">
+    <section>
+     <h3>One rating, two dinners</h3>
+     <p>My hunch is that the work owners do well can be hard to see online. Two restaurants can both have 4.6 stars. On a quick lunch break I might want a generous plate. For a long conversation I’d choose a quiet table.</p>
+     <p>I built UNSEEN around what someone wants today. Try “Seriously spicy” with a $20 limit, then read the sample reviews. “The chili oil made my eyes water” might be a reason to go or a reason to skip it.</p>
+     <a class="text" href="prototype.html">Explore the diner view</a>
+    </section>
+    <section>
+     <h3>Is the sign worth it?</h3>
+     <p>In the example, Fold &amp; Fire has a $16 dish that fits the search, but the price is missing from the window. The owner can try one small change before committing to a bigger campaign.</p>
+     <p>A $40 sign needs five extra orders at $8 each after variable costs. Change either assumption in the calculator. The question I’d bring to Relay is how owners could compare a decision like this with what actually comes in.</p>
+     <a class="text" href="prototype.html#owner">Explore the owner view</a>
+    </section>
+   </div>
+   <section class="wide"><h3>How I’d test it</h3>
+    <p>I’d ask Toronto diners to choose a restaurant using ratings alone or the same options with review excerpts. After the visit, did the experience fit their plans? I’d also track which businesses never appeared. With a willing owner, I’d alternate comparable lunches with and without the sign, record weather and promotions, and compare extra contribution with the sign’s cost.</p>
+   </section>
+   <details><summary>What’s real, what’s simulated, and how I used AI</summary>
+    <p>The tire repair is my experience. The people and places are AI illustrations. The four restaurants, reviews, ratings and costs are fictional. There are no customer interviews or measured results here.</p>
+    <p>I used AI to help refine the story, write the prototype and editing tools, illustrate scenes and narrate with my own cloned voice. The music and sound cues were composed in code. The demo uses preset rules and hand-labelled examples so you can inspect each match. A future model could extract themes from permitted reviews, show supporting and conflicting excerpts, and flag weak evidence. There is no live model, bank connection or Relay endorsement.</p>
+   </details>
+   <details><summary>Read the film transcript</summary><div class="transcript"><p>I thought I needed a new tire. All because of one little nail. Several bigger shops suggested replacing it. Then I found a small, independent tire shop. They repaired it instead. They saved me money. And now, I know exactly where I’m going next time. How many other places like that have I walked right past?</p>
+<p>Picture a restaurant owner in Toronto. You spend all morning folding dumplings by hand. Somewhere before lunch, you’re supposed to film them, edit a video, and figure out what the algorithm wants. Being good at running a business shouldn’t require being good at becoming an influencer. Meanwhile, I can scroll through a hundred places and still have no idea where to eat.</p>
+<p>Imagine two restaurants. Both rated 4.6. One’s known for huge portions on a budget. The other, for quiet tables and family recipes. Same rating. Completely different experiences. I’d pick a different one depending on the night.</p>
+<p>So I built a prototype around a different question. What makes a place right for you? I call it UNSEEN.</p>
+<p>Tonight, I’m in Toronto. I’ve got $20. I want something seriously spicy. Here’s Fold &amp; Fire. $16 for chili oil wontons. But how spicy? I’d use AI to find clues in reviews. In this demo, I mocked up that step. You can check the original wording. “The chili oil made my eyes water.” Perfect. Tight seating? That’s fine. I’m getting takeout.</p>
+<p>Now flip it around. People like me want spicy food under $20. But the owner hasn’t posted prices outside. What if we put the dish, the heat level, and the price in the window? Say the sign costs $40. If each extra order leaves $8 after variable costs, five extra orders pay for it.</p>
+<p>I’d compare similar lunch shifts, with and without the sign. Did the extra orders actually cover the cost? That’s the bet. Help owners find the right customers, and see if it was worth the money.</p>
+<p>That tire shop earned my trust by doing what it already did well. The next great business might be right around the corner. We just haven’t found it yet.</p></div></details>
+   <footer><a href="#top" class="logo"><img src="mark.svg" width="30" height="28" alt="">UNSEEN</a><a class="text" href="prototype.html">Try the prototype</a></footer>
+  </div>
+ </article>
+</main>
+<script>
+const v=document.querySelector('video'), cover=document.querySelector('.cover');
+cover.hidden=false;
+v.controls=false;
+function enter(){cover.hidden=true;v.controls=true;}
+cover.addEventListener('click',()=>{enter();v.focus({preventScroll:true});v.play().catch(()=>{v.controls=true;});});
+v.addEventListener('play',enter);
+v.addEventListener('ended',()=>{cover.hidden=false;v.controls=false;});
+v.addEventListener('error',()=>{document.querySelector('.txtlink').classList.add('show')});
+</script>
+</body>
+</html>
