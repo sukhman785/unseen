@@ -33,7 +33,7 @@ const sample='<span class="sample">Prototype · Fictional data</span>';
 const brand='<a class="brand" href="#discover"><img src="mark.svg" alt="" width="38" height="36">UNSEEN</a>';
 function header(route){
  const section=route==='test'?'owner':route.startsWith('place')?'discover':route;
- return `<header><div class="wrap top">${brand}<nav aria-label="Explore">${[['discover','Discover'],['saved','Saved'+(saved.length?' ('+saved.length+')':'')],['owner','For owners']].map(([p,t])=>`<a href="#${p}" ${section===p?'aria-current="page"':''}>${t}</a>`).join('')}</nav><div class="meta">${sample}<a href="index.html" class="film">${icon('play')} Watch film</a></div></div></header>`
+ return `<header><div class="wrap top">${brand}<nav aria-label="Explore">${[['discover','Discover'],['saved','Saved'+(saved.length?' ('+saved.length+')':'')],['owner','For owners']].map(([p,t])=>`<a href="#${p}" ${section===p?'aria-current="page"':''}>${t}</a>`).join('')}</nav><div class="meta">${sample}</div></div></header>`
 }
 function saveButton(i){
  const on=saved.includes(i);
