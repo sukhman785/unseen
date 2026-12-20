@@ -4,11 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b1915">
-<meta name="description" content="A tire repair, a bowl of wontons and a new way to discover independent businesses. Watch Sukhman Brar’s short film and try the UNSEEN prototype.">
+<meta name="description" content="Explore UNSEEN, an interactive prototype for discovering independent businesses.">
 <meta name="robots" content="noindex">
-<title>UNSEEN | A short film by Sukhman Brar</title>
+<title>UNSEEN | Interactive prototype by Sukhman Brar</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="preload" href="nail.jpg" as="image">
 <link rel="stylesheet" href="film.css">
 </head>
 <body>
@@ -17,17 +16,6 @@
  <nav aria-label="Explore"><a href="#notes" class="notes-link">Project notes</a><a class="cta" href="prototype.html">Try the prototype</a></nav>
 </header>
 <main>
- <section class="theatre" aria-label="UNSEEN film">
-  <div class="player">
-   <video playsinline controls preload="metadata" poster="nail.jpg" aria-label="UNSEEN, a film by Sukhman Brar with open captions" src="unseen.mp4">Watch <a href="unseen.mp4">UNSEEN</a>.</video>
-   <button class="cover" hidden aria-label="Play UNSEEN, 2 minutes 25 seconds">
-    <span class="heading">It started<br>with <em>a nail.</em></span>
-    <span class="play"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18l15-9z"/></svg></span>Play film <span class="duration">2:25</span></span>
-   </button>
-  </div>
-  <div class="credit"><h1>Great businesses deserve to be found.</h1><span>By Sukhman Brar <i></i> Relay Open Call 2026</span></div>
-  <div class="txtlink"><a href="#notes">Project notes</a><a href="unseen.mp4" target="_blank" rel="noopener">Open video file</a></div>
- </section>
  <article id="notes">
   <div class="paper">
    <p class="label">Project notes</p>
@@ -66,15 +54,5 @@
   </div>
  </article>
 </main>
-<script>
-const v=document.querySelector('video'), cover=document.querySelector('.cover');
-cover.hidden=false;
-v.controls=false;
-function enter(){cover.hidden=true;v.controls=true;}
-cover.addEventListener('click',()=>{enter();v.focus({preventScroll:true});v.play().catch(()=>{v.controls=true;});});
-v.addEventListener('play',enter);
-v.addEventListener('ended',()=>{cover.hidden=false;v.controls=false;});
-v.addEventListener('error',()=>{document.querySelector('.txtlink').classList.add('show')});
-</script>
 </body>
 </html>
